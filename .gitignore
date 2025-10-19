@@ -1,0 +1,33 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Environment variables
+.env
+
+# Jupyter notebooks (if used)
+*.ipynb
+
+# MacOS and system files
+.DS_Store
+Thumbs.db
+
+# VSCode and JetBrains settings
+.vscode/
+.idea/
+
+# Local logs and history
+*.log
+.history/
+
+# Excel data (managed externally or auto-generated)
+rss_list.xlsx
+history.xlsx
+
+# Docker ignore file (just for clarity)
+.dockerignore
